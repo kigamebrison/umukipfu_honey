@@ -1,0 +1,19 @@
+{
+  "name": "umukipfu-honey",
+  "version": "1.0.0",
+  "description": "UMUKIPFU HONEY — Forest honey from Nyungwe, Rwanda. Single-page website.",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . -p 3000",
+    "serve": "npx --yes serve ."
+  },
+  "keywords": [
+    "honey",
+    "rwanda",
+    "nyungwe",
+    "umukipfu",
+    "forest-honey",
+    "static-site"
+  ],
+  "license": "MIT"
+}
