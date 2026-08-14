@@ -1,19 +1,19 @@
-# OS
+# OS files
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Editors
-.idea/
+# Editor / IDE
 .vscode/
+.idea/
 *.swp
 *.swo
 *~
 
-# Logs / temp
+# Logs
 *.log
-tmp/
-temp/
 
-# Optional local serve caches
+# Temporary files
+*.tmp
+*.temp
 .cache/
-node_modules/

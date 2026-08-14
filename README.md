@@ -1,69 +1,52 @@
 # UMUKIPFU HONEY
 
-**Forest honey from Nyungwe, Rwanda**
-
-A single-page website presenting UMUKIPFU HONEY — a rare forest honey whose harvest depends on the flowering of the *Umukipfu* liana in Rwanda’s Nyungwe landscape.
-
----
+**Forest Honey from Nyungwe, Rwanda**
 
 ## About
 
-UMUKIPFU is not produced on a fixed schedule. When the forest liana flowers and conditions align, bees forage and a limited harvest becomes possible. The site tells the story of:
+UMUKIPFU is a rare forest honey linked to the flowering of *Umukipfu*, a forest liana in Rwanda’s Nyungwe region. The harvest depends on natural conditions and cannot be scheduled at will.
 
-- The flowering and the forest
-- The origin in the Nyungwe region
-- The beekeepers and their patient work
-- The honey itself and the current harvest
-- Its appearance in a Swiss SRF documentary
+This single-page site tells the story of:
 
-The current harvest is available in Switzerland through the sales partner [Honigkönig](https://www.honigkoenig.ch/deutsch/herkunft/ruanda.php).
+- The flowering of Umukipfu  
+- The origin in the Nyungwe forest landscape  
+- The beekeepers and traditional knowledge  
+- The current harvest  
+- Availability in Switzerland via [Honigkönig](https://www.honigkoenig.ch/)
 
----
+The site is bilingual (English / German) and was featured in a Swiss SRF documentary.
 
-## Live preview
+## Features
 
-Open `index.html` in any modern browser. No build step or server is required — everything (styles, scripts, images) is self-contained in a single file.
-
-```bash
-# Optional: serve locally
-npx serve .
-# or
-python3 -m http.server 8000
-```
-
-Then visit `http://localhost:8000` (or the port shown by the tool you used).
+- Fully responsive design  
+- English / German language switch (persisted in localStorage)  
+- Smooth scrolling navigation  
+- Embedded high-quality imagery (no external image hosting required)  
+- Direct purchase links to the Swiss partner shop  
+- Accessible markup and clear structure  
 
 ---
 
-## Language support
+## Purchase
 
-The page includes English and German. Language preference is stored in `localStorage` and can be switched via the language toggle in the navigation.
+The current harvest is available in Switzerland through:
 
----
-
-## Structure
-
-```
-umukipfu-honey/
-├── index.html      # Complete self-contained website
-├── README.md       # This file
-├── LICENSE         # MIT License
-└── .gitignore
-```
-
-All assets (including the hero image) are embedded. The HTML remains intentionally hard-coded and single-file for simplicity and portability.
+**[Honigkönig – UMUKIPFU HONEY](https://www.honigkoenig.ch/dropnetapps/shop/api/?action=product&id=24238&offer=special_offer)**
 
 ---
 
 ## Credits
 
-- Product & story: UMUKIPFU HONEY
-- Swiss distribution: Honigkönig
-- Featured in: SRF (Swiss public television)
+- Honey origin: Nyungwe forest landscape, Rwanda  
+- Swiss sales partner: [Honigkönig](https://www.honigkoenig.ch/)  
+- Featured in: Swiss SRF documentary  
 
 ---
 
 ## License
 
-This project is released under the [MIT License](LICENSE).  
-Content and brand assets related to UMUKIPFU HONEY remain the property of their respective owners.
+See [LICENSE](LICENSE) for details.
+
+---
+
+*UMUKIPFU HONEY · Nyungwe · Rwanda · 2026*
